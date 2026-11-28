@@ -373,8 +373,282 @@ body {
 
 /* HAZARDS */
 #hazards {
-    background: #ffffff;
-    color: #000000;
+    min-height: 720px;
+    padding: 90px 24px;
+    background:
+        radial-gradient(circle at 85% 10%, rgba(87, 160, 207, 0.14), transparent 22rem),
+        linear-gradient(135deg, #07182e 0%, #0a2342 58%, #0d2d50 100%);
+    color: #ffffff;
+    align-items: stretch;
+}
+
+.hazards-section {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+}
+
+.hazards-shell {
+    width: min(1180px, 100%);
+    margin: 0 auto;
+}
+
+.hazards-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 42px;
+}
+
+.hazards-kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 12px;
+    color: #91c8e8;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+}
+
+.hazards-kicker span {
+    width: 28px;
+    height: 2px;
+    background: #91c8e8;
+}
+
+.hazards-heading h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(48px, 7vw, 82px);
+    line-height: 0.92;
+    letter-spacing: -0.055em;
+}
+
+.hazards-heading h2 em {
+    color: #72acd1;
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+.hazards-intro {
+    max-width: 360px;
+    margin: 0 0 4px;
+    padding-left: 20px;
+    border-left: 1px solid rgba(185, 218, 239, 0.35);
+    color: #bed2e2;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.hazards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.hazard-card {
+    min-height: 330px;
+    padding: 24px;
+    border: 1px solid rgba(182, 215, 238, 0.16);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.055);
+    backdrop-filter: blur(12px);
+    transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+}
+
+.hazard-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(173, 215, 240, 0.55);
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.hazard-card-featured {
+    background: #eaf3f8;
+    color: #09213d;
+}
+
+.hazard-card-featured:hover {
+    background: #f4f8fb;
+}
+
+.hazard-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hazard-number {
+    color: #83bddf;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+.hazard-card-featured .hazard-number {
+    color: #567fa0;
+}
+
+.hazard-level {
+    padding: 6px 9px;
+    border: 1px solid rgba(161, 205, 232, 0.24);
+    border-radius: 999px;
+    color: #acd2e7;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.hazard-card-featured .hazard-level {
+    border-color: rgba(9, 33, 61, 0.12);
+    color: #315773;
+}
+
+.hazard-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 30px 0 22px;
+    border: 1px solid rgba(155, 202, 230, 0.25);
+    border-radius: 50%;
+    color: #b2d9ef;
+}
+
+.hazard-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.hazard-card-featured .hazard-icon {
+    border-color: rgba(9, 33, 61, 0.12);
+    color: #315773;
+}
+
+.hazard-card h3 {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-size: 22px;
+    letter-spacing: -0.03em;
+}
+
+.hazard-card-featured h3 {
+    color: #09213d;
+}
+
+.hazard-card p {
+    min-height: 66px;
+    margin: 0;
+    color: #b5cad8;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.hazard-card-featured p {
+    color: #587086;
+}
+
+.hazard-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+}
+
+.hazard-meta span {
+    padding: 7px 9px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #a8c3d5;
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.hazard-card-featured .hazard-meta span {
+    background: rgba(9, 33, 61, 0.07);
+    color: #4a6680;
+}
+
+.hazards-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 28px;
+    color: #a9bfd0;
+    font-size: 12px;
+}
+
+.hazards-rule {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.hazards-rule i {
+    width: 36px;
+    height: 1px;
+    background: rgba(169, 191, 208, 0.35);
+}
+
+.hazards-footer p {
+    margin: 0;
+}
+
+.hazards-footer strong {
+    color: #ffffff;
+}
+
+@media (max-width: 991px) {
+    #hazards {
+        min-height: auto;
+        padding: 75px 20px;
+    }
+
+    .hazards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 575px) {
+    #hazards {
+        padding: 60px 14px;
+    }
+
+    .hazards-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 28px;
+    }
+
+    .hazards-heading h2 {
+        font-size: 52px;
+    }
+
+    .hazards-intro {
+        max-width: 100%;
+    }
+
+    .hazards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hazard-card {
+        min-height: 300px;
+    }
+
+    .hazards-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
 }
 
 /* RECORDS */
