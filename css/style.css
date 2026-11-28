@@ -2,6 +2,9 @@
    GENERAL SETTINGS
 ================================= */
 
+
+/* hello */
+
 * {
     margin: 0;
     padding: 0;
@@ -347,7 +350,7 @@ body {
 /* HISTORY */
 #history {
     background: #ffffff;
-    color: #000000; 
+    color: #000000;
 }
 
 /* TYPES */
@@ -417,6 +420,4 @@ body {
 }
 
 /* RESPONSIVE */
-@media (max-width: 600px) {
-
-}
+@media (max-width: 600px) {}
